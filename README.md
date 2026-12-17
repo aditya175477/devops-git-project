@@ -8,3 +8,4 @@ A server health check script managed with a Git branching workflow.
 - main: stable releases
 - dev: integration
 - feature/*: individual changes
+- Checks uptime, memory and disk
